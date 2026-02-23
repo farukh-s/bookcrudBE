@@ -1,0 +1,32 @@
+{
+  "books": [
+    {
+      "title": "bookname",
+      "author": "farukh",
+      "pages": 100,
+      "price": 200,
+      "id": 1
+    },
+    {
+      "title": "bookname1",
+      "author": "sameer",
+      "pages": 120,
+      "price": 220,
+      "id": 2
+    },
+    {
+      "title": "bookname2",
+      "author": "richard",
+      "pages": 150,
+      "price": 250,
+      "id": 3
+    },
+    {
+      "title": "as",
+      "author": "asdfrr",
+      "pages": "asdf",
+      "price": "asdf",
+      "id": 4
+    }
+  ]
+}
